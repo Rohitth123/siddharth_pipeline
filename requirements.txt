@@ -1,0 +1,7 @@
+pandas
+numpy
+sqlalchemy
+mysqlclient
+python-dotenv
+regex
+openpyxl
